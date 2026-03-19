@@ -14,3 +14,26 @@ A API permite gerenciar uma lista de tarefas (todos), incluindo criação, lista
 ---
 
 ## 📂 Estrutura do projeto
+
+minha-api/
+│── main.go
+│── go.mod
+│── go.sum
+
+
+---
+
+## ⚙️ Como executar o projeto
+
+### 1️⃣ Clonar o repositório
+
+```bash
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+cd sua-api
+
+go mod tidy
+
+go run main.go
+
+http://localhost:9090
